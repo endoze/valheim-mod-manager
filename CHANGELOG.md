@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.4.4](https://github.com/endoze/valheim-mod-manager/compare/v0.4.3...v0.4.4) - 2026-12-04
+
+### Other
+
+- update Cargo.lock dependencies
+
 ## [0.4.3](https://github.com/endoze/valheim-mod-manager/compare/v0.4.2...v0.4.3) - 2026-11-18
 
 ### Other
