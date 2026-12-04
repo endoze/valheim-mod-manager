@@ -2245,9 +2245,9 @@ dependencies = [
 
 [[package]]
 name = "thunderstore-engine"
-version = "0.5.0"
+version = "0.5.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d6caddab5585edf9c96a3da9630faacba8db766066c4cd9ceb51ddffb288186b"
+checksum = "689b02dd8d5593e60d0d2562201c88b20f233c9185602ad67c96b840d46ec8e7"
 dependencies = [
  "base64",
  "crc32fast",
