@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.4.6](https://github.com/endoze/valheim-mod-manager/compare/v0.4.5...v0.4.6) - 2026-12-26
+
+### Other
+
+- trim debug info in the dev profile
+
 ## [0.4.5](https://github.com/endoze/valheim-mod-manager/compare/v0.4.4...v0.4.5) - 2026-12-10
 
 ### Other
